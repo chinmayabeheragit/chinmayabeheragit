@@ -2,41 +2,6 @@
  "user": "chinmayabeheragit",
  "days": [
   {
-   "date": "2025-11-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-27",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-28",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-29",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-11-30",
    "level": 0,
    "count": 0
@@ -1853,12 +1818,17 @@
   },
   {
    "date": "2026-11-28",
-   "level": 3,
-   "count": 9
+   "level": 4,
+   "count": 10
+  },
+  {
+   "date": "2026-11-29",
+   "level": 0,
+   "count": 0
   }
  ],
  "stats": {
-  "total": 231,
+  "total": 232,
   "longest_streak": 54,
   "current_streak": 54,
   "best_day": {
