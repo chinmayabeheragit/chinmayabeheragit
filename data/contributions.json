@@ -1839,11 +1839,16 @@
   {
    "date": "2026-12-16",
    "level": 1,
-   "count": 2
+   "count": 3
+  },
+  {
+   "date": "2026-12-17",
+   "level": 0,
+   "count": 0
   }
  ],
  "stats": {
-  "total": 248,
+  "total": 249,
   "longest_streak": 56,
   "current_streak": 2,
   "best_day": {
